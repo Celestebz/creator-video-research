@@ -1,0 +1,9 @@
+.venv/
+knowledge/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.mp4
+*.webm
+*.mkv
